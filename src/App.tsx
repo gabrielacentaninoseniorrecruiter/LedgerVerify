@@ -422,9 +422,15 @@ export default function App() {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-8 px-6 py-4">
           <a
             href="#top"
-            className="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0"
+            className="inline-flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0"
           >
-            LedgerVerify
+            <img
+              src="/logo.png"
+              alt="LedgerVerify logo"
+              referrerPolicy="no-referrer"
+              className="h-8 w-8 rounded-md object-contain shrink-0"
+            />
+            <span>LedgerVerify</span>
           </a>
 
           <nav
