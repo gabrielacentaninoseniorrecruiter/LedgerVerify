@@ -1,0 +1,6 @@
+{
+  "name": "LedgerVerify",
+  "description": "Convert PDF and image bank statements into math-verified QuickBooks, Xero, and Excel spreadsheets with zero-storage privacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
